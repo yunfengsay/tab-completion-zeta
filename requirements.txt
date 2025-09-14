@@ -1,0 +1,21 @@
+# 核心训练与数据
+transformers>=4.44.0
+datasets>=2.20.0
+trl>=0.9.6
+accelerate>=0.34.2
+peft>=0.13.2
+bitsandbytes>=0.43.3
+
+# 推理/工具
+pandas>=2.2.2
+tqdm>=4.66.4
+
+# 智谱 AI Python SDK（评测时调用 glm-4.5）
+zhipuai>=2.1.0
+
+# Unsloth（从 Git 指定 commit，以贴近原笔记）
+unsloth @ git+https://github.com/unslothai/unsloth.git@038e6d4c8d40207a87297ab3aaf787c19b1006d1
+
+# 许多聊天/因果 LM 可能需要的分词依赖
+sentencepiece>=0.2.0
+protobuf>=4.25.3
